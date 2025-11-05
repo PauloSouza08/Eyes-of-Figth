@@ -1,0 +1,182 @@
+.programas-container {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.intro-text {
+    color: #333;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.artes-destaque {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.arte-card {
+    background-color: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    width: 300px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.arte-card:hover {
+    transform: translateY(-6px);
+}
+
+.arte-card.vertical .placeholder-img {
+    background-color: #dbe3f0;
+    height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-weight: bold;
+}
+
+.arte-card h3 {
+  background-color: #0c1424;
+  text-align: center;
+  padding: 1rem;
+  color: #ffffff;
+}
+
+.artes-grid {
+    margin-top: 4rem;
+}
+
+.artes-grid h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #0c1424;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card .placeholder-img {
+    background-color: #e0e7ef;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 14px;
+    max-width: 600px;
+    width: 90%;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    animation: modalFade 0.3s ease;
+}
+
+.modal-content h2 {
+    color: #0c1424;
+}
+
+.modal-content p {
+    color: #333;
+    line-height: 1.5;
+    margin-top: 1rem;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #333;
+}
+
+.btn-pratica {
+    margin-top: 1.5rem;
+    background-color: #0c1424;
+    color: #fff;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-pratica:hover {
+    background-color: #f3c13a;
+    color: #111;
+}
+
+.footer {
+    background-color: #0c1424;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 4rem;
+}
+
+@keyframes modalFade {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .grid-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .arte-card.vertical .placeholder-img {
+        height: 360px;
+    }
+}

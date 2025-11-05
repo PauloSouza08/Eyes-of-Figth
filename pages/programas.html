@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programas — Eyes of Fight</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/programas.css">
+    <link rel="icon" href="../imagens/logotipo.png" type="image/png">
+
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Eyes of Fight</div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="programas.html" class="active">Programas</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="programas-container">
+        <h1>Programas de Treino</h1>
+        <p class="intro-text">Explore nossas experiências imersivas em realidade virtual — escolha sua arte marcial e descubra seu potencial.</p>
+
+        <section class="artes-destaque">
+            <div class="arte-card vertical" data-modal="muaythai">
+                <div class="placeholder-img"><img src="../imagens/programas/muaythai.jpg" alt="Representação em desenho do Muay Thai"></div>
+                <h3>Muay Thai</h3>
+            </div>
+
+            <div class="arte-card vertical" data-modal="jiujitsu">
+                <div class="placeholder-img"><img src="../imagens/programas/bjj.jpg" alt="Representação em desenho do Jiu-Jitsu brasieiro"></div>
+                <h3>Jiu-Jitsu</h3>
+            </div>
+
+            <div class="arte-card vertical" data-modal="boxe">
+                <div class="placeholder-img"><img src="../imagens/programas/boxe.jpg" alt="Representação em desenho do Boxe"></div>
+                <h3>Boxe</h3>
+            </div>
+        </section>
+
+        <section class="artes-grid">
+            <h2>Outras Disciplinas</h2>
+            <div class="grid-container">
+                <div class="card" data-modal="karate"><div class="placeholder-img">Karate</div></div>
+                <div class="card" data-modal="taekwondo"><div class="placeholder-img">Taekwondo</div></div>
+                <div class="card" data-modal="kungfu"><div class="placeholder-img">Kung Fu</div></div>
+                <div class="card" data-modal="capoeira"><div class="placeholder-img">Capoeira</div></div>
+                <div class="card" data-modal="mma"><div class="placeholder-img">MMA</div></div>
+                <div class="card" data-modal="kravmaga"><div class="placeholder-img">Krav Maga</div></div>
+                <div class="card" data-modal="aikido"><div class="placeholder-img">Aikido</div></div>
+                <div class="card" data-modal="kickboxing"><div class="placeholder-img">Kickboxing</div></div>
+                <div class="card" data-modal="sambo"><div class="placeholder-img">Sambo</div></div>
+                <div class="card" data-modal="judo"><div class="placeholder-img">Judô</div></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modais -->
+    <div class="modal" id="modal-muaythai">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Muay Thai</h2>
+            <p>Conhecido como a “Arte das Oito Armas”, o Muay Thai combina golpes de punho, cotovelo, joelho e canela. É uma arte tailandesa com raízes militares e foco em explosão, resistência e precisão.</p>
+            <p>No treinamento do Eyes of Fight, o praticante enfrenta simulações de combate realistas com feedback de impacto, tempo de reação e variação de clinch, aprimorando técnica e potência.</p>
+            <button class="btn-pratica" onclick="praticarArte('Muay Thai')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-jiujitsu">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Jiu-Jitsu</h2>
+            <p>O Jiu-Jitsu é uma arte de controle e alavanca, focada em dominar o adversário com técnica e estratégia. Sua filosofia preza pela eficiência e autocontrole.</p>
+            <p>No programa Eyes of Fight, as simulações treinam transições, pegadas e finalizações em ambientes responsivos, com adversários de diferentes estilos e níveis de resistência.</p>
+            <button class="btn-pratica" onclick="praticarArte('Jiu-Jitsu')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-boxe">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Boxe</h2>
+            <p>O Boxe é a arte da distância e do tempo. Trabalha reflexos, precisão e leitura corporal. Uma modalidade clássica de alta intensidade mental e física.</p>
+            <p>No Eyes of Fight, você treina footwork, defesas e combinações em rounds simulados com IA adaptativa, aprimorando ritmo, foco e tomada de decisão sob pressão.</p>
+            <button class="btn-pratica" onclick="praticarArte('Boxe')">Começar Prática</button>
+        </div>
+    </div>
+
+    <!-- Modais das outras artes -->
+    <div class="modal" id="modal-karate">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Karate</h2>
+            <p>O Karate é uma arte japonesa que prioriza golpes diretos, disciplina e autocontrole. Baseia-se em equilíbrio, precisão e timing.</p>
+            <p>No programa Eyes of Fight, você pratica kihon, kata e kumite com IA que corrige postura e resposta de tempo.</p>
+            <button class="btn-pratica" onclick="praticarArte('Karate')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-taekwondo">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Taekwondo</h2>
+            <p>Arte coreana conhecida por seus chutes altos e acrobáticos, que exigem flexibilidade e precisão.</p>
+            <p>O treino em realidade virtual aprimora controle de perna, velocidade e reação com alvos móveis.</p>
+            <button class="btn-pratica" onclick="praticarArte('Taekwondo')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-kungfu">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Kung Fu</h2>
+            <p>O Kung Fu é uma arte chinesa milenar baseada em fluidez, coordenação e ritmo corporal.</p>
+            <p>O programa simula sequências de movimentos e treina a harmonia entre respiração e combate.</p>
+            <button class="btn-pratica" onclick="praticarArte('Kung Fu')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-capoeira">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Capoeira</h2>
+            <p>Combina luta, dança e ritmo. A Capoeira é uma expressão corporal brasileira que exige coordenação e improviso.</p>
+            <p>No simulador, o praticante trabalha esquiva, ginga e ataque sincronizados com a música e o tempo do jogo.</p>
+            <button class="btn-pratica" onclick="praticarArte('Capoeira')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-mma">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>MMA</h2>
+            <p>O MMA reúne técnicas de diversas modalidades, unindo grappling, trocação e condicionamento total.</p>
+            <p>No Eyes of Fight, você alterna treinos de striking e ground game, enfrentando oponentes dinâmicos.</p>
+            <button class="btn-pratica" onclick="praticarArte('MMA')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-kravmaga">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Krav Maga</h2>
+            <p>Técnica israelense de defesa pessoal, direta e prática, focada em neutralizar ameaças rapidamente.</p>
+            <p>As simulações incluem cenários de defesa urbana, reação sob estresse e desarmes controlados.</p>
+            <button class="btn-pratica" onclick="praticarArte('Krav Maga')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-aikido">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Aikido</h2>
+            <p>O Aikido é uma arte pacífica japonesa baseada em redirecionar a energia do oponente.</p>
+            <p>No treinamento, o aluno pratica quedas, rolamentos e técnicas de fluxo contínuo.</p>
+            <button class="btn-pratica" onclick="praticarArte('Aikido')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-kickboxing">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Kickboxing</h2>
+            <p>Combina socos e chutes potentes com ritmo agressivo e resistência física intensa.</p>
+            <p>Os treinos virtuais desafiam o praticante com rounds cronometrados e oponentes em ritmo crescente.</p>
+            <button class="btn-pratica" onclick="praticarArte('Kickboxing')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-sambo">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Sambo</h2>
+            <p>Arte russa que mistura judô e wrestling, com foco em quedas rápidas e controle no solo.</p>
+            <p>O programa inclui drills de arremesso e transição em ambientes de combate realistas.</p>
+            <button class="btn-pratica" onclick="praticarArte('Sambo')">Começar Prática</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-judo">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Judô</h2>
+            <p>O Judô enfatiza o uso inteligente da força do oponente, com projeções e controle no solo.</p>
+            <p>No treino virtual, o aluno aprimora equilíbrio e tempo de entrada em simulações dinâmicas de competição.</p>
+            <button class="btn-pratica" onclick="praticarArte('Judô')">Começar Prática</button>
+        </div>
+    </div>
+    <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <strong>Eyes of Fight</strong>
+                    <p>R. Guilhermina Maria da Conceição, 128 - Centro de Itaquaquecetuba</p>
+                </div>
+                <nav>
+                    <a href="../index.html">Início</a>
+                    <a href="sobre.html">Sobre</a>
+                    <a href="contato.html">Contato</a>
+                </nav>
+                <small>© 2025 Eyes of Fight — Projeto acadêmico</small>
+            </div>
+        </footer>
+    <script src="../js/main.js"></script>
+</body>
+</html>

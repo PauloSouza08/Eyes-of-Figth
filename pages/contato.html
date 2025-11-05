@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Contato — Eyes of Fight</title>
+        <link rel="stylesheet" href="../css/global.css">
+        <link rel="stylesheet" href="../css/styles.css">
+        <link rel="icon" href="../imagens/logotipo.png" type="image/png">
+
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="logo">Eyes of Fight</div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="programas.html">Programas</a></li>
+                    <li><a href="contato.html" class="active">Contato</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main class="container contact-page">
+            <h1>Contato</h1>
+            <p>Preencha o formulário para solicitar uma demonstração ou tirar dúvidas.</p>
+
+            <form class="contact-form" action="#" onsubmit="return handleContact(event)">
+                <label for="name">Nome</label>
+                <input id="name" name="name" required>
+
+                <label for="email">E‑mail</label>
+                <input id="email" name="email" type="email" required>
+
+                <label for="message">Mensagem</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+
+                <p class="form-actions">
+                    <button class="btn primary" type="submit">Enviar</button>
+                </p>
+            </form>
+
+            <section class="contact-info">
+                <h2><br/>Onde estamos</h2>
+                <p>Laboratório de Realidade Aumentada — R. Guilhermina Maria da Conceição, 128 - Centro de Itaquaquecetuba</p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <strong>Eyes of Fight</strong>
+                    <p>R. Guilhermina Maria da Conceição, 128 - Centro de Itaquaquecetuba</p>
+                </div>
+                <nav>
+                    <a href="../index.html">Início</a>
+                    <a href="pages/sobre.html">Sobre</a>
+                    <a href="pages/programas.html">Programas</a>
+                </nav>
+                <small>© 2025 Eyes of Fight — Projeto acadêmico</small>
+            </div>
+        </footer>
+
+        <script src="../js/main.js"></script>
+    </body>
+</html>

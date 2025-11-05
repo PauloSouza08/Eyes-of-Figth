@@ -1,0 +1,74 @@
+
+/* RESET E STYLE GLOBAL */
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0
+}
+:root{
+  --bg:#0f1724; /* escuro para header/footer */
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent:#ff4d4f; /* cor de destaque */
+  --accent-2:#1e90ff;
+  --maxw:1100px;
+  --radius:12px;
+}
+body{
+  font-family:Inter,system-ui,Arial,Helvetica,sans-serif;
+  color:#111;
+  line-height:1.5;
+  background:#f7f8fb
+}
+
+/* NAVBAR GLOBAL */
+
+.navbar {
+  background-color: #0c1424;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 3rem
+}
+.navbar .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a.active {
+  border-bottom: 2px solid #f3c13a;
+}
+
+/* FOOTER GLOBAL */
+
+.site-footer{
+  background:var(--bg);
+  color:white;
+  padding:20px 0;
+  margin-top:28px
+}
+.footer-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:18px;
+  padding:0 28px
+}
+.site-footer nav a{
+  color:rgba(255,255,255,0.85);
+  margin-left:12px
+}

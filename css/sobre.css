@@ -1,0 +1,44 @@
+.sobre-container {
+  max-width: 1000px;
+  margin: 80px auto;
+  line-height: 1.8;
+  color: #222;
+}
+
+.sobre-container h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 45px;
+  color: #0a0a0a;
+}
+
+.sobre-container h3 {
+  color: #e60000;
+  margin-top: 40px;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.sobre-container p, .sobre-container li {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.sobre-container ul, .sobre-container ol {
+  padding-left: 25px;
+}
+
+.sobre-container strong {
+  color: #111;
+}
+
+.sobre-container em {
+  color: #333;
+}
+
+.sobre-container .slogan {
+  margin-top: 10px;
+  font-style: italic;
+  color: #e60000;
+  font-weight: 600;
+}
